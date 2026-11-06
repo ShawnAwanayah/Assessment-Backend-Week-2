@@ -57,8 +57,8 @@ def delete_experiment(id):
         return jsonify({"error": "Not correct HTTP method"}), 405
     deleted = delete_experiments_id(conn, id)
 
-    if deleted is None:
-        return jsonify({"error": f"Unable to locate experiement with ID {id}."}), 404
+    if deleted is False:
+        return jsonify({"error": "something"}), 404
     return jsonify({"message": "sucess"}), 200
 
 

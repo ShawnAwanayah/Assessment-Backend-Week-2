@@ -32,7 +32,7 @@ def get_experiments(conn: connection, exp_type=None, score_over=None) -> dict:
         JOIN species sp
         ON (sub.species_id = sp.species_id)
         JOIN experiment_type et
-        ON (e.experiment_type_id = et.experiment_type_id);
+        ON (e.experiment_type_id = et.experiment_type_id)
         """
         if exp_type is not None or score_over is not None:
             query += f" WHERE"
