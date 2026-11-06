@@ -5,9 +5,9 @@ plugins: platformdirs-4.14.5
 collected 73 items
 
 test_queries.py ...................F.........F..                         [ 43%]
-test_routes.py ...F..F...........FFFFFFFFFFFFF..FFFFFFFF                 [100%]
+test_routes.py ...F..F...........FFFF...FFF.FF..FFFFFFFF                 [100%]
 
-======================== 25 failed, 48 passed in 11.40s ========================
+======================== 21 failed, 52 passed in 10.67s ========================
 ************* Module api
 marine_experiments/api.py:35:0: C0116: Missing function or method docstring (missing-function-docstring)
 marine_experiments/api.py:55:0: C0116: Missing function or method docstring (missing-function-docstring)
