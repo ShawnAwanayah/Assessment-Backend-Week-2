@@ -4,17 +4,22 @@ rootdir: /home/runner/work/Assessment-Backend-Week-2/Assessment-Backend-Week-2/m
 plugins: platformdirs-4.14.5
 collected 73 items
 
-test_queries.py ..FFF..FFF.FFFF.FFFFFFFFFFFFFFFF                         [ 43%]
-test_routes.py FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF                 [100%]
+test_queries.py ...................F.........F..                         [ 43%]
+test_routes.py ...F..F...........FFFFFFFFFFFFF..FFFFFFFF                 [100%]
 
-======================== 67 failed, 6 passed in 10.24s =========================
+======================== 25 failed, 48 passed in 11.40s ========================
 ************* Module api
+marine_experiments/api.py:35:0: C0116: Missing function or method docstring (missing-function-docstring)
+marine_experiments/api.py:55:0: C0116: Missing function or method docstring (missing-function-docstring)
+marine_experiments/api.py:55:22: W0622: Redefining built-in 'id' (redefined-builtin)
 marine_experiments/api.py:3:0: W0611: Unused datetime imported from datetime (unused-import)
-marine_experiments/api.py:5:0: W0611: Unused request imported from flask (unused-import)
 marine_experiments/api.py:6:0: W0611: Unused sql imported from psycopg2 (unused-import)
 ************* Module database_functions
-marine_experiments/database_functions.py:16:0: C0304: Final newline missing (missing-final-newline)
+marine_experiments/database_functions.py:38:21: W1309: Using an f-string that does not have any interpolated variables (f-string-without-interpolation)
+marine_experiments/database_functions.py:42:25: W1309: Using an f-string that does not have any interpolated variables (f-string-without-interpolation)
+marine_experiments/database_functions.py:52:0: C0112: Empty function docstring (empty-docstring)
+marine_experiments/database_functions.py:52:44: W0622: Redefining built-in 'id' (redefined-builtin)
 
 ------------------------------------------------------------------
-Your code has been rated at 7.89/10 (previous run: 7.89/10, +0.00)
+Your code has been rated at 8.57/10 (previous run: 8.57/10, +0.00)
 
