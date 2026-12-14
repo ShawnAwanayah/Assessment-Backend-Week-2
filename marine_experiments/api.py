@@ -38,6 +38,7 @@ def get_experiment():
 
     valid_types = ['intelligence', 'obedience', 'aggression']
     if exp_type is not None:
+        exp_type = exp_type.lower()
         if exp_type not in valid_types:
             return jsonify({"error": "Invalid value for 'type' parameter"}), 400
 
@@ -51,15 +52,15 @@ def get_experiment():
     return jsonify(get_experiments(conn, exp_type, score_over)), 200
 
 
-@app.route("/experiment/<id>", methods=["DELETE"])
-def delete_experiment(id):
+@app.route("/experiment/<experiment_id>", methods=["DELETE"])
+def delete_experiment(experiment_id):
     if request.method != "DELETE":
         return jsonify({"error": "Not correct HTTP method"}), 405
-    deleted = delete_experiments_id(conn, id)
+    deleted = delete_experiments_id(conn, experiment_id)
 
-    if deleted is False:
+    if deleted is None:
         return jsonify({"error": "something"}), 404
-    return jsonify({"message": "sucess"}), 200
+    return deleted, 200
 
 
 if __name__ == "__main__":
