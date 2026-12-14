@@ -1,25 +1,21 @@
 ============================= test session starts ==============================
 platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
 rootdir: /home/runner/work/Assessment-Backend-Week-2/Assessment-Backend-Week-2/marine_experiments
-plugins: platformdirs-4.14.5
+plugins: platformdirs-4.14.10
 collected 73 items
 
 test_queries.py ...................F.........F..                         [ 43%]
-test_routes.py ...F..F...........FFFF...FFF.FF..FFFFFFFF                 [100%]
+test_routes.py .........................................                 [100%]
 
-======================== 21 failed, 52 passed in 10.67s ========================
+======================== 2 failed, 71 passed in 17.65s =========================
 ************* Module api
 marine_experiments/api.py:35:0: C0116: Missing function or method docstring (missing-function-docstring)
-marine_experiments/api.py:55:0: C0116: Missing function or method docstring (missing-function-docstring)
-marine_experiments/api.py:55:22: W0622: Redefining built-in 'id' (redefined-builtin)
+marine_experiments/api.py:56:0: C0116: Missing function or method docstring (missing-function-docstring)
 marine_experiments/api.py:3:0: W0611: Unused datetime imported from datetime (unused-import)
 marine_experiments/api.py:6:0: W0611: Unused sql imported from psycopg2 (unused-import)
 ************* Module database_functions
-marine_experiments/database_functions.py:38:21: W1309: Using an f-string that does not have any interpolated variables (f-string-without-interpolation)
-marine_experiments/database_functions.py:42:25: W1309: Using an f-string that does not have any interpolated variables (f-string-without-interpolation)
-marine_experiments/database_functions.py:52:0: C0112: Empty function docstring (empty-docstring)
-marine_experiments/database_functions.py:52:44: W0622: Redefining built-in 'id' (redefined-builtin)
+marine_experiments/database_functions.py:55:0: C0112: Empty function docstring (empty-docstring)
 
 ------------------------------------------------------------------
-Your code has been rated at 8.57/10 (previous run: 8.57/10, +0.00)
+Your code has been rated at 9.09/10 (previous run: 9.09/10, +0.00)
 
